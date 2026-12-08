@@ -1,0 +1,5 @@
+- generic [active] [ref=f2e1]:
+  - heading "\"I came, I saw, I conquered.\" — Julius Caesar" [level=1] [ref=f2e2]
+  - 'heading "I told my computer I needed a break, and it said: \"No problem, I''ll go to sleep.\"" [level=2] [ref=f2e3]'
+  - link "Click here to go to the second page." [ref=f2e4] [cursor=pointer]:
+    - /url: second.html

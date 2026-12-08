@@ -1,0 +1,4 @@
+- generic [active] [ref=f1e1]:
+  - heading "This is the second page." [level=1] [ref=f1e2]
+  - link "Click here to go back." [ref=f1e3] [cursor=pointer]:
+    - /url: index.html
